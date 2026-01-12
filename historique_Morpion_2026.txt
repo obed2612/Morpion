@@ -1,0 +1,174 @@
+===== Nouvelle partie =====
+Joueur X : obed
+Joueur O : mariah
+Historique des coups :
+obed (X) → case (2,2)
+mariah (O) → case (1,2)
+obed (X) → case (2,1)
+mariah (O) → case (1,1)
+obed (X) → case (3,3)
+mariah (O) → case (1,3)
+Victoire de mariah
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur X : obed
+Joueur O : junior
+Historique des coups :
+obed (X) → (1,1)
+junior (O) → (1,2)
+obed (X) → (1,3)
+junior (O) → (2,2)
+obed (X) → (2,1)
+junior (O) → (3,1)
+obed (X) → (2,3)
+junior (O) → (3,2)
+Victoire de junior
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur 1 : junior
+Joueur 2 : obed
+Historique des coups :
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur 1 : obed
+Joueur 2 : mariah
+Historique des coups :
+obed (X) → (1,1)
+mariah (O) → (1,2)
+obed (X) → (2,2)
+mariah (O) → (2,3)
+obed (X) → (3,2)
+mariah (O) → (1,3)
+obed (X) → (2,1)
+mariah (O) → (3,3)
+Victoire de mariah
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur 1 : obed
+Joueur 2 : mariah
+Historique des coups :
+obed (X) → (1,1)
+mariah (O) → (1,2)
+obed (X) → (2,2)
+mariah (O) → (2,3)
+obed (X) → (3,2)
+mariah (O) → (1,3)
+obed (X) → (2,1)
+mariah (O) → (3,3)
+Victoire de mariah
+
+===== Nouvelle partie =====
+Mode : Avec IA
+Joueur 1 : g
+Joueur 2 : Ordinateur
+Historique des coups :
+g (X) → (1,1)
+Ordinateur (O) → (3,1)
+g (X) → (2,2)
+Ordinateur (O) → (2,3)
+g (X) → (3,3)
+Victoire de g
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur 1 : obed
+Joueur 2 : benahamed
+Historique des coups :
+obed (X) → (1,1)
+benahamed (O) → (1,2)
+obed (X) → (1,3)
+benahamed (O) → (2,1)
+obed (X) → (2,2)
+benahamed (O) → (2,3)
+obed (X) → (3,1)
+Victoire de obed
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Historique des coups :
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Historique des coups :
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur X : obed
+Joueur O : mariah
+Historique des coups :
+obed (X) → (1,1)
+mariah (O) → (1,2)
+obed (X) → (1,3)
+mariah (O) → (2,1)
+obed (X) → (2,2)
+mariah (O) → (2,3)
+obed (X) → (3,1)
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur X : obed
+Joueur O : mariah
+Historique des coups :
+obed (X) → (1,1)
+mariah (O) → (1,2)
+obed (X) → (1,3)
+mariah (O) → (2,1)
+obed (X) → (2,2)
+mariah (O) → (2,3)
+obed (X) → (3,1)
+
+===== Nouvelle partie =====
+Mode : Avec IA
+Joueur X : obed
+Joueur O : Ordinateur
+Historique des coups :
+obed (X) → (1,1)
+Ordinateur (O) → (2,3)
+obed (X) → (1,2)
+Ordinateur (O) → (3,2)
+obed (X) → (1,3)
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur X : obed
+Joueur O : mariah
+Historique des coups :
+obed (X) → (1,1)
+mariah (O) → (3,3)
+obed (X) → (1,2)
+mariah (O) → (1,3)
+obed (X) → (2,2)
+mariah (O) → (2,3)
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur X : mariah
+Joueur O : obed
+Historique des coups :
+mariah (X) → (1,1)
+obed (O) → (1,2)
+mariah (X) → (1,3)
+obed (O) → (2,1)
+mariah (X) → (2,3)
+obed (O) → (2,2)
+mariah (X) → (3,1)
+obed (O) → (3,3)
+mariah (X) → (3,2)
+
+===== Nouvelle partie =====
+Mode : Deux joueurs
+Joueur X : Obed
+Joueur O : Banahammed
+Historique des coups :
+Obed (X) → (1,1)
+Banahammed (O) → (1,2)
+Obed (X) → (1,3)
+Banahammed (O) → (2,1)
+Obed (X) → (2,2)
+Banahammed (O) → (2,3)
+Obed (X) → (3,1)
+
